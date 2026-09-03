@@ -1,0 +1,35 @@
+# ==============================================================================
+# CALGARY BOARD OF EDUCATION — GITIGNORE
+# ==============================================================================
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Data Artifacts (Descomenta si no deseas subir los archivos Parquet generados)
+# data/bronze/*
+# data/silver/*
+# data/gold/*
+
+# Environment Variables & Secrets
+.env
+.env.*
+
+# VS Code & IDE Settings
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
